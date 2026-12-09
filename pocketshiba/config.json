@@ -1,6 +1,6 @@
 {
     "minVersion": "",
-    "latestVersion": "1.0",
+    "latestVersion": "1.1",
     "updateMessage": "",
     "appStoreUrl": "https://apps.apple.com/app/id6807673819",
     "announcements": [
@@ -16,10 +16,10 @@
         {
             "id": "2026-11-redbrick-open",
             "title": "令人懷念的紅磚老街已經開放！",
-            "body": "紅磚騎樓下，豆花攤冒著熱氣，茶館飄著茶香，電視正播著晚間新聞，角落的投幣式搖搖馬，還在等著誰呢？\n\n夕陽西下，老商店裡的琺瑯燈一盞盞亮起，燈影搖曳，彷彿時光從未離去。紅磚老街已經開放，一起來開封時光膠囊吧！",
+            "body": "紅磚騎樓下，豆花攤冒著熱氣，茶館飄著茶香，電視正播著晚間新聞，角落的投幣式搖搖馬，還在等著誰呢？\n\n夕陽西下，老商店裡的琺瑯燈一盞盞亮起，燈影搖曳，彷彿時光從未離去。紅磚老街已經開放，一起來開封時光膠囊吧！\n\n紅磚老街開放到 2027 年 5 月 31 日。",
             "imageUrl": "https://acornden.com/pocketshiba/notice/2026-11-redbrick-open.jpg",
             "startAt": "2026-10-31T00:00:00+08:00",
-            "endAt": "2026-12-31T23:59:59+08:00",
+            "endAt": "2027-05-31T23:59:59+08:00",
             "minAppVersion": "",
             "maxAppVersion": ""
         },
