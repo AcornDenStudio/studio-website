@@ -5,28 +5,40 @@
     "appStoreUrl": "https://apps.apple.com/app/id6807673819",
     "announcements": [
         {
+            "id": "2026-12-snowyonsen-open",
+            "title": "雪國文豪的雞白湯溫泉已經開放！",
+            "body": "穿過白雪皚皚的山林，便能抵達這座終年熱氣蒸騰的溫泉鄉……\n一年之中最寒冷的日子，正是造訪雞白湯溫泉的好時節！白雪覆蓋整座山間小鎮，溫泉的白煙緩緩升起，遠道而來的蓬鬆小雞們也紛紛入住，準備享受一年一度的冬日假期。\n帶著柴犬來雪國短住一陣子吧！在雪花紛飛的街道上悠閒散步，挑選一些只有雪國才買得到的好東西，再找個暖呼呼的地方消磨一整個下午。新的一年，不妨從一場慢悠悠的旅行開始。",
+            "imageUrl": "https://acornden.com/pocketshiba/notice/2026-12-snowyonsen-open.jpg",
+            "startAt": "2026-12-23T00:00:00+08:00",
+            "endAt": "",
+            "minAppVersion": "",
+            "maxAppVersion": ""
+        },
+        {
+            "id": "2026-12-coat-snowflake",
+            "title": "冬季限定・雪花柴登場！",
+            "body": "雪國的冬天，連柴犬都染上了雪花色彩！\n雖然看起來像是某種冰品，但仍然是一隻暖呼呼的小狗。\n「雪花柴」限時禮包現正販售中！",
+            "imageUrl": "https://acornden.com/pocketshiba/notice/2026-12-snowyonsen-open.jpg",
+            "startAt": "2026-12-23T00:00:00+08:00",
+            "endAt": "2027-05-31T23:59:59+08:00",
+            "minAppVersion": "",
+            "maxAppVersion": ""
+        },
+        {
             "id": "2026-10-welcome-review",
-            "title": "口袋柴犬！",
-            "body": "歡迎來到口袋柴犬！\n\n狗狗很開心能與你一起生活！\n\n如果你喜歡這裡，歡迎到 App Store 留下好評。你的一句話，是我們這個小小工作室繼續做下去的力量。",
+            "title": "歡迎來到《口袋柴犬》！",
+            "body": "從今天開始，口袋裡多住了一隻小小柴犬！\n一起去各種地方散步，買各種喜歡的東西，慢慢佈置房間，不知不覺間，一起累積了美好的回憶，以及一點點好體力。\n希望你與柴犬（還有甜甜圈人）都能在這裡度過快樂的日子。\n\n如果你喜歡《口袋柴犬》，也歡迎到 App Store 留下評價與心得或者想要旅行的地方。\n對於製作這款遊戲的生物而言，那是非常珍貴的鼓勵。（請五星支持甜甜圈人！）\n\n祝　玩得開心\n\n橡實洞工作室 敬上",
+            "imageUrl": "",
             "startAt": "",
             "endAt": "",
             "minAppVersion": "",
             "maxAppVersion": ""
         },
         {
-            "id": "2026-11-redbrick-open",
-            "title": "令人懷念的紅磚老街已經開放！",
-            "body": "紅磚騎樓下，豆花攤冒著熱氣，茶館飄著茶香，電視正播著晚間新聞，角落的投幣式搖搖馬，還在等著誰呢？\n\n夕陽西下，老商店裡的琺瑯燈一盞盞亮起，燈影搖曳，彷彿時光從未離去。紅磚老街已經開放，一起來開封時光膠囊吧！\n\n紅磚老街開放到 2027 年 5 月 31 日。",
-            "imageUrl": "https://acornden.com/pocketshiba/notice/2026-11-redbrick-open.jpg",
-            "startAt": "2026-10-31T00:00:00+08:00",
-            "endAt": "2027-05-31T23:59:59+08:00",
-            "minAppVersion": "",
-            "maxAppVersion": ""
-        },
-        {
             "id": "2026-10-coat-bundles",
-            "title": "特殊柴犬花色禮包販售中！",
-            "body": "三款特別的柴犬花色禮包上架囉！\n\n・剛出爐的鬆軟生吐司，白白軟軟，帶著淡淡的奶香。\n・焙茶般溫潤的棕色，暖呼呼的，好像聞得到茶香。\n・濃郁的橙棕色，像一杯加了冰塊的泰式奶茶。\n\n每個禮包除了花色，還附上狗狗幣 600、腳印寶石 30 顆和雞胸肉 2 份，每款限購一次。歡迎前往「禮包」查看詳情！",
+            "title": "今日午茶菜單・三款特殊柴犬花色禮包登場！",
+            "body": "想為QQ柴換個新花色嗎？\n現正推出三款看起來十分美味的柴犬花色——\n・生吐司柴｜剛出爐的鬆軟生吐司，彷彿還帶著溫暖細膩的奶香。\n・焙茶柴｜如焙茶般溫潤的棕色，帶有令人安心的暖意，是適合陪伴午後時光的小狗。\n・泰奶柴｜濃郁而明亮的橙棕色，宛如一杯加入煉乳與碎冰的泰式奶茶。\n每款花色禮包皆附有狗狗幣 600 枚、腳印寶石 30 顆及雞胸肉 2 份，每款限購一次。\n歡迎前往「禮包」查看詳情！",
+            "imageUrl": "",
             "startAt": "",
             "endAt": "",
             "minAppVersion": "",
@@ -94,6 +106,11 @@
             "productId": "com.AcornDenStudio.PocketShiba.bundle.coat_thai_tea",
             "startAt": "",
             "endAt": ""
+        },
+        {
+            "productId": "com.AcornDenStudio.PocketShiba.bundle.coat_snowflake_white",
+            "startAt": "",
+            "endAt": "2027-05-31T23:59:59+08:00"
         }
     ]
 }
